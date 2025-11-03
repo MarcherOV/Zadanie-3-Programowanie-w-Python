@@ -1,0 +1,14 @@
+[
+    {
+        "title": "Python Tutorial from scratch",
+        "author": "Python Pro",
+        "year": "2006",
+        "is_available": true
+    },
+    {
+        "title": "Python Pro Development",
+        "author": "Noob Developer",
+        "year": "2022",
+        "is_available": false
+    }
+]
